@@ -1,0 +1,15 @@
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\bin\Debug\net9.0\Module1FirstCode.exe
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\bin\Debug\net9.0\Module1FirstCode.deps.json
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\bin\Debug\net9.0\Module1FirstCode.runtimeconfig.json
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\bin\Debug\net9.0\Module1FirstCode.dll
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\bin\Debug\net9.0\Module1FirstCode.pdb
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.AssemblyInfoInputs.cache
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.AssemblyInfo.cs
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.csproj.CoreCompileInputs.cache
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.sourcelink.json
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.dll
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\refint\Module1FirstCode.dll
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.pdb
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\Module1FirstCode.genruntimeconfig.cache
+D:\OneDrive\Codes\OOP\oopcsharp\Module1FirstCode\obj\Debug\net9.0\ref\Module1FirstCode.dll
